@@ -1,0 +1,105 @@
+/*div {
+    background-color: rgba(70, 70, 255, 0.698);
+    width: 0px;
+    height: 0px;
+    border: 50%;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgba(0, 44, 0, 0.698);
+}
+
+.torzs {
+    background-color: brown;
+    transform: translateX(50%);
+    height: 25px;
+    width: 20px;
+    left: 50%;
+    position: absolute;
+}
+
+.ag {
+    height: 0;
+    width: 0;
+    border-right: 60px solid transparent;
+    border-left: 60px solid transparent;
+    border-bottom: 60px solid rgba(0, 44, 0, 0.698);
+    transition: border-bottom 0.5s ease;
+    animation: animation 2s infinite;
+}
+
+.ag :hover  {
+    border-bottom: 60px solid rgba(0, 44, 0, 0.698);
+}
+
+.fa {
+    width: 120px;
+    position: relative;
+}
+
+@keyframes animation {
+    from {
+        border-bottom: 60px solid rgba(0, 44, 0, 0.698);
+    }
+    to {
+        border-bottom: 60px solid rgba(1, 82, 1, 0.698);
+    }
+}*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+div {
+    border: 50%;
+
+}
+
+body    {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: radial-gradient(ellipse at top, #285943 0%, #102b25 65%);
+}
+
+#elsőháromszög  {
+    border-bottom: 60px solid #005018;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    position: relative;
+}
+
+#másodikháromszög  {
+    border-bottom: 80px solid #00330f;
+    border-left: 80px solid transparent;
+    border-right: 80px solid transparent;
+    position: relative;
+}
+
+#harmadikháromszög  {
+    border-bottom: 100px solid #001f09;
+    border-left: 100px solid transparent;
+    border-right: 100px solid transparent;
+    position: relative;
+}
+
+.fa {
+    height: 500px;
+    width: 500px;
+    margin: auto;
+    background-color: radial-gradient(ellipse at top, #285943 0%, #102b25 65%);
+}
+
+.level {
+    height: 0px;
+    width: 0px;
+    border: 50%;
+    margin: auto;
+}
+
+#törzs  {
+    background-color: brown;
+    margin: auto;
+    width: 20px;
+    height: 30px;
+}
